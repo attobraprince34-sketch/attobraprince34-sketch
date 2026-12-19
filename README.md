@@ -1,6 +1,6 @@
 <!-- ============================== EN-TÊTE ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:db2777&height=230&section=header&text=ATTOBRA%20PRINCE&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Ing%C3%A9nieur%20informaticien%20%C2%B7%20R%C3%A9seaux%20%26%20D%C3%A9veloppement%20web&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="ATTOBRA PRINCE"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:db2777&height=230&section=header&text=ATTOBRA%20PRINCE&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Ing%C3%A9nieur%20informaticien%20%C2%B7%20R%C3%A9seaux%20et%20D%C3%A9veloppement%20web&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="ATTOBRA PRINCE"/>
 </p>
 
 <p align="center">
